@@ -13,7 +13,7 @@ const HeroScene = dynamic(
 
 const STATUS_ROWS = [
   { label: "SYSTEM", value: "ONLINE", dot: true },
-  { label: "FOCUS", value: "BACKEND / AI / CLOUD" },
+  { label: "FOCUS", value: "LLMOPS / MLOPS / CLOUD" },
   { label: "LOCATION", value: "INDIA" },
 ];
 

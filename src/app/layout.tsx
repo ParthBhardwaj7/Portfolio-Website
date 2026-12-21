@@ -19,14 +19,14 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 const heroName = process.env.NEXT_PUBLIC_HERO_NAME ?? "Parth";
-const heroTitle = process.env.NEXT_PUBLIC_HERO_TITLE ?? "Backend Developer";
+const heroTitle = process.env.NEXT_PUBLIC_HERO_TITLE ?? "LLMOps & MLOps Engineer";
 const siteUrl = (process.env.NEXT_PUBLIC_APP_URL ?? "https://localhost:3000").replace(/\/$/, "");
 
 export async function generateMetadata(): Promise<Metadata> {
   const about = await getPublicAbout().catch(() => null);
 
   const title = `${heroName} — ${heroTitle}`;
-  const description = `Personal portfolio of ${heroName}, a ${heroTitle} building scalable backend systems, cloud infrastructure and intelligent applications.`;
+  const description = `Portfolio of ${heroName}, ${heroTitle}. LLM agents, RAG, evaluation, observability and cloud infrastructure.`;
 
   const favicon = about?.favicon?.trim() || null;
   const ogImage = about?.ogImage?.trim() || null;
@@ -43,7 +43,10 @@ export async function generateMetadata(): Promise<Metadata> {
       heroName,
       heroTitle,
       "portfolio",
-      "backend engineer",
+      "LLMOps",
+      "MLOps",
+      "LLM evaluation",
+      "RAG",
       "AI engineer",
       "cloud",
       "Go",

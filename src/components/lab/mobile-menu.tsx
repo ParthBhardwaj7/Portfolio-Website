@@ -82,7 +82,7 @@ export function MobileMenu({
         transition={{ delay: 0.4 }}
         className="relative mt-auto px-6 pb-10 font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground"
       >
-        Backend × AI × Cloud
+        LLMOps × MLOps × Cloud
       </motion.div>
     </motion.div>
   );

@@ -1,6 +1,6 @@
 export const siteConfig = {
   heroName: process.env.NEXT_PUBLIC_HERO_NAME ?? "Parth",
-  heroTitle: process.env.NEXT_PUBLIC_HERO_TITLE ?? "Backend Developer",
+  heroTitle: process.env.NEXT_PUBLIC_HERO_TITLE ?? "LLMOps & MLOps Engineer",
   /** Optional résumé PDF URL — shows View/Download + nav when Admin → About has no `resumeUrl` */
   resumeUrl: process.env.NEXT_PUBLIC_RESUME_URL?.trim() || null,
   /** Optional mail icon in sidebar; set in .env as NEXT_PUBLIC_CONTACT_EMAIL */

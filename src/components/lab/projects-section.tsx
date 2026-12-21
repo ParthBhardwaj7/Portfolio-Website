@@ -24,7 +24,7 @@ export function ProjectsSection({ projects }: { projects: ProjectVM[] }) {
           index="02"
           label="Work"
           title="Selected projects — engineered to be operated, not just shipped."
-          description="Monitoring stacks, LLM-driven tooling and infrastructure. Each project below is real, with the problem, solution and architecture explained."
+          description="LLM agents, RAG and the infrastructure that runs them. Each case study covers the problem, the solution and the architecture."
         />
 
         <motion.div

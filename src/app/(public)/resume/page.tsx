@@ -8,7 +8,7 @@ export const revalidate = 60;
 
 export const metadata: Metadata = {
   title: "Résumé",
-  description: "Résumé of Parth Bhardwaj — Backend Engineer · AI × Cloud × Systems.",
+  description: "Résumé of Parth Bhardwaj — LLMOps & MLOps Engineer.",
 };
 
 export default async function ResumePage() {

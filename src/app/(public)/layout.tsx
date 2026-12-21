@@ -37,7 +37,7 @@ export default async function PublicLayout({ children }: { children: React.React
           Skip to main content
         </a>
 
-        <LoadingScreen name={heroName.toUpperCase()} tagline="Backend × AI × Cloud" />
+        <LoadingScreen name={heroName.toUpperCase()} tagline="LLMOps × MLOps × Cloud" />
         <ScrollProgress />
         <BackgroundSystem />
         <Navbar
@@ -50,8 +50,8 @@ export default async function PublicLayout({ children }: { children: React.React
           {children}
           <Footer
             name={heroName}
-            tagline="Backend × AI × Cloud"
-            bioShort="Backend & AI engineer building scalable systems, cloud infrastructure and intelligent applications."
+            tagline="LLMOps × MLOps × Cloud"
+            bioShort="LLMOps and MLOps engineer: I build LLM systems, measure them, and run them in the cloud."
             email={email}
             location="India"
             availability="Open to opportunities"

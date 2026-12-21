@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 
 const heroName = process.env.NEXT_PUBLIC_HERO_NAME ?? "Parth";
-const heroTitle = process.env.NEXT_PUBLIC_HERO_TITLE ?? "Backend Developer";
+const heroTitle = process.env.NEXT_PUBLIC_HERO_TITLE ?? "LLMOps & MLOps Engineer";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {

@@ -74,7 +74,7 @@ export function ContactSection({
             variants={fadeUp}
             className="mt-2 max-w-xl text-pretty text-base leading-relaxed text-muted-foreground sm:text-lg"
           >
-            Open to engineering opportunities, freelance backend work, and conversations about
+            Open to LLMOps, MLOps and AI platform roles, and conversations about
             distributed systems, observability and applied AI.
           </motion.p>
 

@@ -162,7 +162,7 @@ export default async function HomePage() {
   // Professional support line — the giant name above already says who he is,
   // so the greeting tagline stays out of the hero.
   const supportLine =
-    "I build scalable backend systems, cloud infrastructure and intelligent software.";
+    "I build LLM systems and the operations around them: evaluation, tracing, cost control, safe rollouts and cloud infrastructure.";
   const email = extractEmail(about?.contactCaption) ?? process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? null;
   const socials = toSocialLinks(social);
   const aboutParagraphs = splitParagraphs(about?.content);
@@ -174,7 +174,7 @@ export default async function HomePage() {
       <Hero
         heroLines={heroLines}
         supportLine={supportLine}
-        eyebrow="Backend Engineer × AI × Cloud"
+        eyebrow="LLMOps & MLOps Engineer"
         availability="Open to opportunities"
       />
 
@@ -203,7 +203,7 @@ export default async function HomePage() {
 
         <ResumeSection
           name={heroName}
-          role={process.env.NEXT_PUBLIC_HERO_TITLE ?? "Backend Engineer"}
+          role={process.env.NEXT_PUBLIC_HERO_TITLE ?? "LLMOps & MLOps Engineer"}
           location="India"
           email={email}
           experience={experienceVMs}

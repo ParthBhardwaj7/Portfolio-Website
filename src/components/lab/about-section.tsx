@@ -25,7 +25,7 @@ export function AboutSection({
         <SectionHeading
           index="01"
           label="About"
-          title="Building scalable systems, designed to fail gracefully."
+          title="Building LLM systems you can measure, trace and trust."
         />
 
         <div ref={ref} className="mt-16 grid items-start gap-12 md:grid-cols-[1.1fr_0.9fr] md:gap-16">
@@ -102,7 +102,7 @@ export function AboutSection({
                   </div>
 
                   <div className="space-y-2 font-mono text-[10px]">
-                    {["Backend", "AI", "Cloud"].map((f) => (
+                    {["LLMOps", "MLOps", "Cloud"].map((f) => (
                       <div
                         key={f}
                         className="flex items-center justify-between border-t border-line pt-2 text-foreground/90"
